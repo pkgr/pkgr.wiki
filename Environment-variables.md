@@ -12,3 +12,8 @@ Here is the list of the environment variables set by `pkgr`, and that will be av
 `PORT` | 6000 | The port where the first web process of your application will listen
 `PATH` | /opt/example-sinatra-app/bin:/opt/example-sinatra-app/vendor/bundle/bin:...:/usr/sbin | An updated `PATH` for your application
 
+You can set new variables for your application using the [[CLI]]:
+
+```
+sudo example-sinatra-app config:set DATABASE_URL=postgres://user:pass@host:port/dbname
+```
