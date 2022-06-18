@@ -8,7 +8,7 @@ Use this option to specify which distributions to target. Each target accepts a 
 
 The available distributions can be found in [Supported distributions](https://doc.packager.io/documentation/distributions/).
 
-By default, packages will be built for `ubuntu-14.04`, `centos-6`, and `debian-7`.
+By default, packages will be built for `ubuntu-20.04`, `centos-7`, and `debian-10`.
 
 Use the distribution name as a key to the `targets` hash, as follows:
 
@@ -211,6 +211,8 @@ Those environment variables will NOT be available when installing the package (e
 
 ## `notifications`
 
+Note : only available on Packager.io.
+
 Whenever a build fails or is successful on a branch, the default is to send an email notification to the authors and committers of the relevant commits (but only those who have also an account on Packager.io).
 
 If you wish to disable all email notifications, add the following to your .pkgr.yml file:
@@ -257,7 +259,7 @@ Note : only available on Packager.io.
 Sometimes third-party software is required for the packaging of your app to be successful. For instance, some Rails apps require a database to be present when precompiling assets, or even an instance of Redis. If you need to have such services started automatically for you before the packaging process starts, you can easily specify them:
 
 services:
-  - postgres
+  - postgres:10
   - redis
 
 They will be made available on their default port and address, and will automatically be shut down when your build finishes.
