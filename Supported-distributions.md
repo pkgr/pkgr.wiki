@@ -34,6 +34,11 @@ Unless specified otherwise, packages will only target the x86-64 architecture (i
 
 ## Debian
 
+### Debian 11 Bullseye
+
+* identifier: `debian-11`
+* init system: systemd
+
 ### Debian 10 Buster
 
 * identifier: `debian-10`
