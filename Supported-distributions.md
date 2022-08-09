@@ -9,6 +9,8 @@ Unless specified otherwise, packages will only target the x86-64 architecture (i
 * identifier: `ubuntu-22.04`
 * init system: systemd
 
+Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu 22.04 ships with libssl3, which is not supported by older ruby versions.
+
 ### Ubuntu 20.04 Focal
 
 * identifier: `ubuntu-20.04`
