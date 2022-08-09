@@ -1,4 +1,4 @@
-pkgr and Packager.io supports a large variety of target platforms for your packages.
+pkgr and [Packager.io](https://packager.io) supports a large variety of target platforms for your packages.
 
 Unless specified otherwise, packages will only target the x86-64 architecture (i.e. 64 bits Intel/AMD processors only).
 
