@@ -16,7 +16,7 @@ Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu
 * identifier: `ubuntu-20.04`
 * init system: systemd
 
-### Ubuntu 18.04 Bionic
+### Ubuntu 18.04 Bionic (EOL)
 
 * identifier: `ubuntu-18.04`
 * init system: systemd
@@ -46,7 +46,7 @@ Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu
 * identifier: `debian-10`
 * init system: systemd
 
-### Debian 9 Stretch
+### Debian 9 Stretch (EOL)
 
 * identifier: `debian-9`
 * init system: systemd
@@ -78,6 +78,10 @@ Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu
 * init system: upstart
 
 ## SuSE Linux Enterprise
+
+### Suse Linux Enterprise Server 15
+* identifier: `sles-15`
+* init system: systemd
 
 ### Suse Linux Enterprise Server 12
 * identifier: `sles-12`
