@@ -36,6 +36,11 @@ Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu
 
 ## Debian
 
+### Debian 12 Booksworm
+
+* identifier: `debian-12`
+* init system: systemd
+
 ### Debian 11 Bullseye
 
 * identifier: `debian-11`
