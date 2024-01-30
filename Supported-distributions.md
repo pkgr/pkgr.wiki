@@ -68,6 +68,11 @@ Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu
 
 ## CentOS / RHEL
 
+### CentOS / RHEL 9.x
+
+* identifier: `centos-9`
+* init system: systemd
+
 ### CentOS / RHEL 8.x
 
 * identifier: `centos-8`
