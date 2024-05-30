@@ -4,6 +4,11 @@ Unless specified otherwise, packages will only target the x86-64 architecture (i
 
 ## Ubuntu
 
+### Ubuntu 24.04 Noble
+
+* identifier: `ubuntu-24.04`
+* init system: systemd
+
 ### Ubuntu 22.04 Jammy
 
 * identifier: `ubuntu-22.04`
@@ -36,7 +41,7 @@ Notes: for ruby apps, Ubuntu 22.04 requires ruby 3.1+, because by default Ubuntu
 
 ## Debian
 
-### Debian 12 Booksworm
+### Debian 12 Bookworm
 
 * identifier: `debian-12`
 * init system: systemd
