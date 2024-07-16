@@ -182,6 +182,16 @@ after_install: "packaging/debian/postinstall.sh"
 
 The file will be called with the arguments given to postinstall files for the distribution where the package is being installed. For debian-based distributions, please refer to https://www.debian.org/doc/debian-policy/ch-maintainerscripts.html.
 
+## `before_remove`
+
+If you need to execute things just before the package is removed or updated on the user's machine, you can specify a `before_remove` option, the value being the path to a file in your repository (it must have a shebang, e.g. `#!/usr/bin/env bash`):
+
+```
+before_remove: "packaging/debian/preremove.sh"
+```
+
+The file will be called with the arguments given to preremove files for the distribution where the package is being removed. For debian-based distributions, please refer to https://www.debian.org/doc/debian-policy/ch-maintainerscripts.html.
+
 ## `cli`
 
 By default, all packages come with a [command-line utility](https://doc.packager.io/documentation/cli/) to manage your application. In some cases it may not be needed, for instance if the application you're packaging is itself a command-line utility with its own executable.
